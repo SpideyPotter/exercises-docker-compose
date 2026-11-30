@@ -1,6 +1,6 @@
 services:
   frontend:
-    image: frontend
+    image: spideypotter/example-frontend:latest
   backend:
     image: spideypotter/example-backend:latest
     environment:
